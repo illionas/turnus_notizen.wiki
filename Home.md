@@ -1,1 +1,1 @@
-Wiki test [testest]
+Wiki test [[testtest]]
